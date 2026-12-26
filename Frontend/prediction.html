@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Predict - Mental Health Prediction Model</title><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"></head><body><div class="glow"></div><div id="nav"></div>
+<main><section><div class="wrap narrow">
+  <h1>Your prediction</h1>
+  <div id="progress"></div>
+  <div class="glass form">
+    <div id="stage"></div>
+    <div id="apierr"></div>
+    <div class="actions"><button class="btn ghost" id="prev">&larr; Previous</button><button class="btn" id="next">Next &rarr;</button></div>
+    <div class="loading" id="loading" hidden role="status"><div><div class="spin"></div><p class="muted">Analysing your patterns...</p></div></div>
+  </div>
+  <datalist id="countries"></datalist>
+</div></section></main>
+<div id="foot"></div><script src="js/main.js"></script><script src="js/api.js"></script><script src="js/prediction.js"></script></body></html>

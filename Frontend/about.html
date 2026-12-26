@@ -1,0 +1,39 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>About - Mental Health Prediction Model</title><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"></head><body><div class="glow"></div><div id="nav"></div>
+<main><section><div class="wrap">
+  <h1 style="font-size:clamp(2rem,4vw,3rem)">About the <span class="grad">model</span></h1>
+  <p class="muted" style="max-width:640px">The Mental Health Prediction Model takes student information about digital habits, academic life, sleep, activity and stress, and uses a trained machine learning model to return a numerical prediction score.</p>
+</div></section>
+<section><div class="wrap"><h2 class="reveal">Input features</h2><div class="grid g3">
+  <div class="glass card reveal" data-tilt><h3>Age</h3><p>Student's age in years.</p></div>
+  <div class="glass card reveal" data-tilt><h3>Gender</h3><p>Male or Female.</p></div>
+  <div class="glass card reveal" data-tilt><h3>Country</h3><p>Country of residence. The backend groups it internally.</p></div>
+  <div class="glass card reveal" data-tilt><h3>Academic level</h3><p>High School, Undergraduate or Graduate.</p></div>
+  <div class="glass card reveal" data-tilt><h3>Most used platform</h3><p>The social media platform used most.</p></div>
+  <div class="glass card reveal" data-tilt><h3>Purpose of use</h3><p>Networking, Education, Entertainment or News.</p></div>
+  <div class="glass card reveal" data-tilt><h3>Average daily usage</h3><p>Hours on social media per day.</p></div>
+  <div class="glass card reveal" data-tilt><h3>Daily unlocks</h3><p>Times the phone is unlocked per day.</p></div>
+  <div class="glass card reveal" data-tilt><h3>Study hours</h3><p>Hours spent studying per day.</p></div>
+  <div class="glass card reveal" data-tilt><h3>Physical activity hours</h3><p>Hours of physical activity per day.</p></div>
+  <div class="glass card reveal" data-tilt><h3>Sleep hours per night</h3><p>Average hours of sleep.</p></div>
+  <div class="glass card reveal" data-tilt><h3>Stress level</h3><p>Low, Medium, High or Very High.</p></div>
+</div></div></section>
+<section><div class="wrap"><h2 class="reveal">Machine learning workflow</h2><div class="grid g6">
+  <div class="glass card reveal" style="text-align:center"><div class="step-n" style="margin:0 auto 10px">1</div><h3>Data Collection</h3></div>
+  <div class="glass card reveal" style="text-align:center"><div class="step-n" style="margin:0 auto 10px">2</div><h3>Data Preprocessing</h3></div>
+  <div class="glass card reveal" style="text-align:center"><div class="step-n" style="margin:0 auto 10px">3</div><h3>Feature Engineering</h3></div>
+  <div class="glass card reveal" style="text-align:center"><div class="step-n" style="margin:0 auto 10px">4</div><h3>Model Training</h3></div>
+  <div class="glass card reveal" style="text-align:center"><div class="step-n" style="margin:0 auto 10px">5</div><h3>Model Evaluation</h3></div>
+  <div class="glass card reveal" style="text-align:center"><div class="step-n" style="margin:0 auto 10px">6</div><h3>Model Prediction</h3></div>
+</div><p class="muted" style="font-size:.85rem">This is the general workflow of a machine learning project.</p></div></section>
+<section><div class="wrap"><h2 class="reveal">Technical architecture</h2><div class="grid g4">
+  <div class="glass card reveal"><p>Frontend</p><h3>HTML, CSS, JavaScript</h3></div>
+  <div class="glass card reveal"><p>Backend</p><h3>Python FastAPI</h3></div>
+  <div class="glass card reveal"><p>Data validation</p><h3>Pydantic</h3></div>
+  <div class="glass card reveal"><p>Model storage</p><h3>Joblib / Pickle</h3></div>
+</div></div></section>
+<section><div class="wrap"><h2 class="reveal">How prediction works</h2><div class="flow reveal">
+  <div class="glass card"><h3 class="grad">Frontend</h3><p>Collects and validates your 12 inputs, then sends JSON with Fetch.</p></div><span class="arrow">&rarr;</span>
+  <div class="glass card"><h3 class="grad">FastAPI backend</h3><p>Receives POST /predict and validates it with Pydantic.</p></div><span class="arrow">&rarr;</span>
+  <div class="glass card"><h3 class="grad">Mental_Health_Model.pkl</h3><p>The trained model returns a numerical score.</p></div>
+</div><p class="muted" style="font-size:.9rem;margin-top:14px">The score travels back the same way and appears on your results dashboard.</p></div></section></main>
+<div id="foot"></div><script src="js/main.js"></script></body></html>
