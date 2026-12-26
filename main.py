@@ -17,7 +17,7 @@ app.add_middleware(
         "http://127.0.0.1:5173",
         "http://localhost:5500",
         "http://127.0.0.1:5500",
-        "https://mental-health-prediction-model-tekx.onrender.com"
+        "https://mental-health-prediction-model-texk.onrender.com"
     ],
     allow_credentials=False,
     allow_methods=["*"],
