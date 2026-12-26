@@ -1,5 +1,5 @@
 // One place to change the backend address
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = "https://mental-health-prediction-model-dbu4.onrender.com";
 
 async function getPrediction(payload) {
   let res;
